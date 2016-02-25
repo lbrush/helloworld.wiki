@@ -1,6 +1,3 @@
-#Some presentations
-[Home](https://github.com/lbrush/helloworld/wiki)
-
 Here are some presentations:
 
 -about my research synthetic biologist of choice Dr Mitchell Joachim, Ph.D. founder of Terreform One.
